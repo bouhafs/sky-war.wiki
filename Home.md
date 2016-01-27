@@ -1,5 +1,5 @@
-SKY WAR
+# SKY WAR
 
-Appuyer sur SPACE pour jouer
-Déplacer la fusée avec les flèches
-Atteindre la sortie le plus vite sans se faire toucher par les météorites 
+Appuyer sur SPACE pour jouer****
+Déplacer la fusée avec les flèches****
+Atteindre la sortie le plus vite sans se faire toucher par les météorites ****
